@@ -51,7 +51,8 @@ A partir da **raiz do projeto**:
 
 ```r
 source("packages.R")
-rmarkdown::render("src/mba_ciencia_de_dados_enade_exemplo.Rmd")
+rmarkdown::render("src/mba_ciencia_de_dados_enade_exemplo.Rmd",
+                  output_file = "mba-ciencia-de-dados-enade-exemplo.html", output_dir = "outputs")
 ```
 
 ## Resultado esperado
